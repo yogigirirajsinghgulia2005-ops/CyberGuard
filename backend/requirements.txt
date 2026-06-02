@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+psutil
+watchdog
+python-dotenv
+requests
+scikit-learn
+pandas
+numpy
+reportlab

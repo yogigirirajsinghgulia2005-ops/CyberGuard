@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+
+# Environment
+.env
+*.env
+
+# Logs & Generated
+backend/logs/
+*.pdf
+
+# Build output
+frontend/dist/
+desktop/dist/
+desktop/out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
